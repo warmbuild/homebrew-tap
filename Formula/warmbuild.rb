@@ -1,10 +1,10 @@
-# Written by scripts/publish-action.sh for each release (1.14.2 and 6385042a66537a17fae3cf1eaebd96d31f72df335fe46f20d83e6e84c73b11e1 filled in).
+# Written by scripts/publish-action.sh for each release (1.14.3 and 4fa4c64eb8eaed05d830d3d9b12c481aa6d450147df6974809b218fa781430b7 filled in).
 class Warmbuild < Formula
   desc "Xcode compilation cache: local builds reuse what CI already compiled"
   homepage "https://github.com/warmbuild/action"
-  url "https://github.com/warmbuild/action/releases/download/v1.14.2/warmbuild.mjs"
-  version "1.14.2"
-  sha256 "6385042a66537a17fae3cf1eaebd96d31f72df335fe46f20d83e6e84c73b11e1"
+  url "https://github.com/warmbuild/action/releases/download/v1.14.3/warmbuild.mjs"
+  version "1.14.3"
+  sha256 "4fa4c64eb8eaed05d830d3d9b12c481aa6d450147df6974809b218fa781430b7"
   license "MIT"
 
   depends_on :macos
